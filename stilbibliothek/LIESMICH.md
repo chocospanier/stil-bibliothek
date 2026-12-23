@@ -1,12 +1,12 @@
 # Stil-Bibliothek
 
-289 Video-Stile für Kurzvideos, so beschrieben, dass ein Mensch oder eine KI sie in einem Code-Motor (Remotion, Canvas, SVG) nachbauen kann: mit Messzahlen, Schnittmuster, Rezept, Material-Prompts, Abnahme-Werten und bekannten Fallen; dazu Karten für Zeichen-Motoren, die einen Stil aus Code malen (Strich für Strich, Kunstgeschichte, Erklär-Grammatiken, Bilder, die sich selbst malen). Stand 06.11.2026.
+294 Video-Stile für Kurzvideos, so beschrieben, dass ein Mensch oder eine KI sie in einem Code-Motor (Remotion, Canvas, SVG) nachbauen kann: mit Messzahlen, Schnittmuster, Rezept, Material-Prompts, Abnahme-Werten und bekannten Fallen; dazu Karten für Zeichen-Motoren, die einen Stil aus Code malen (Strich für Strich, Kunstgeschichte, Erklär-Grammatiken, Bilder, die sich selbst malen). Stand 06.11.2026.
 
 ## Was drin ist
 | Datei | Inhalt |
 |---|---|
 | [FAMILIEN.md](FAMILIEN.md) | Einstieg: alle Stil-Familien, je Wirkung, Regler, Einsatz und Karten |
-| [karten/](karten/) | 289 Stil-Karten, eine Datei je Stil, Kopfblock maschinenlesbar (YAML) |
+| [karten/](karten/) | 294 Stil-Karten, eine Datei je Stil, Kopfblock maschinenlesbar (YAML) |
 | [INDEX.md](INDEX.md) · [index.json](index.json) | Übersicht je Familie, alle Kopfblöcke als JSON zum Filtern |
 | [EFFEKT_VOKABULAR.md](EFFEKT_VOKABULAR.md) | rund 180 feste Kennungen für Techniken (Schnitt, Kamera, Look, Text, Figur, Ton, Dramaturgie) |
 | [EFFEKTE.md](EFFEKTE.md) | wie oft jede Technik über alle Karten vorkommt |

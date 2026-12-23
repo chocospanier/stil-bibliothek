@@ -7,8 +7,9 @@
 ## Was hier liegt
 | Ordner | Inhalt |
 |---|---|
-| `stilbibliothek/` | 289 Stil-Karten in 24 Familien. Einstieg `FAMILIEN.md`, Anleitung für dich `SKILL.md`, Erzählformen und Bild-Checkliste `GRAMMATIK.md`, Zwecke und Branchen für die Stilwahl `ZWECKE.md`, Filter über `werkzeuge/bibliothek_index.py --filter` |
+| `stilbibliothek/` | 294 Stil-Karten in 24 Familien. Einstieg `FAMILIEN.md`, Anleitung für dich `SKILL.md`, Erzählformen und Bild-Checkliste `GRAMMATIK.md`, Zwecke und Branchen für die Stilwahl `ZWECKE.md`, Filter über `werkzeuge/bibliothek_index.py --filter` |
 | `starter/` | Remotion-Projekt mit 29 Bausteinen plus Tonspur, Helfern (darunter `freistellen.py` für Produktfotos und Logos) und 114 fertigen Beispielen. Einstieg `starter/LIESMICH.md`, Bausteine `starter/BAUSTEINE.md` |
+| `starter/stuecke/` | Fünf Meisterstücke mit Quelltext: Satz mit Gewicht, Zeig die Sache, Papierbühne, Formel und Ablauf, Studio 3D. Nennt `stil.json` ein `stueck`, kopierst du dessen Ordner und änderst nur die Kopie. Einstieg `starter/stuecke/LIESMICH.md` |
 | `pruefen/` | `FEHLERKATALOG.md` (acht Ursachen, Checkliste vor dem Rendern) und `PRUEFER.md` (die Rolle des frischen Prüfers) |
 | `werkzeuge/` | Video vermessen, Vorprüfung, Handwerk-Prüfung mit Berichtsseite, Streifen, Kamerabewegung, Kartenfilter. Einrichtung `werkzeuge/INSTALL.md` |
 | `.claude/skills/` und `starter/werkzeuge/animskills/` | Neun Zeichen-Motoren (Strichzeichnung, Malstil-Rezepte, Erklär-Grammatiken, Whiteboard mit zeichnender Hand, Formeln, selbstzeichnende Bilder, Aquarell-Figur, Canvas mit Web-Audio, Collage über Dienste, 3D-Kino; die Erklär-Grammatiken laufen im Malstil-Motor) hinter einem Einstieg `starter/werkzeuge/animskill.py`; je Motor eine Skill-Hülle. Einrichten einmal mit `python -I starter/werkzeuge/animskills/einrichten.py --pruefen` |

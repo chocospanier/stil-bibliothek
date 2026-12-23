@@ -1,7 +1,7 @@
 {
- "anzahl": 289,
+ "anzahl": 294,
  "zahlen": {
-  "karten": 289,
+  "karten": 294,
   "familien": 24,
   "bausteine": 29,
   "beispiele": 114,
@@ -211,8 +211,8 @@
  },
  "creator": {
   "eingeschraenkt": 105,
-  "nein": 25,
-  "ja": 159
+  "nein": 26,
+  "ja": 163
  },
  "karten": [
   {
@@ -11306,6 +11306,160 @@
    "datei": "karten/formel-tafel.md",
    "nur_code": true,
    "zeichen_motor": "manim"
+  },
+  {
+   "id": "formel-und-ablauf",
+   "name": "Formel und Ablauf",
+   "familie": "erklaerstimme",
+   "kurz": "Eine Formel entsteht aus dem Bild: Der Pfeil wird zum Formelzeichen, der Würfel zur Dichte, der Tropfen zum Volumen; heller Papiergrund, saubere Schrift, die Szene darunter läuft weiter.",
+   "kern": [
+    "kein Formelteil erscheint ohne Herkunft aus dem gezeigten Ding",
+    "gleiche Farbe für dieselbe Größe in Bild und Formel",
+    "die Szene unter der Formel steht nie still"
+   ],
+   "energie": 2,
+   "format_quelle": "9:16",
+   "laenge_s": [
+    10,
+    40
+   ],
+   "bauweg": "handbau",
+   "stueck": "formel-und-ablauf",
+   "messung": {
+    "shot_median_s": 11.67,
+    "schnitte_pro_s": 0.0,
+    "schnitte_verlauf": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "schnitt_auf_beat": "niedrig",
+    "lufs": "stumm gemessen",
+    "helligkeit": 0.54,
+    "kontrast": 0.253,
+    "farbigkeit": 0.275
+   },
+   "sollwerte": {
+    "lufs": -14
+   },
+   "schnittmuster_16tel": [
+    15,
+    18,
+    4,
+    15,
+    23,
+    19
+   ],
+   "palette": {
+    "grund": "#F3ECDD",
+    "text": "#1F2A2B",
+    "akzent": "#C2471F",
+    "wasser": "#2F6C79",
+    "oel": "#DBA52B",
+    "tief": "#173F4B"
+   },
+   "effekte": [
+    "schaubild",
+    "formwandel",
+    "titelkarte",
+    "partikel",
+    "kamera-steht",
+    "neu:formel-aus-ding",
+    "neu:kraftpfeil"
+   ],
+   "kamera": "Steht. Bewegung kommt aus der Szene und aus Teilen, die vom Ding in die Formel wandern.",
+   "ton": "Erzählstimme mit einem Satz je Schritt, leises Bett; ein kleiner Klang, wenn ein Formelteil ankommt.",
+   "braucht": [
+    "nur-typo"
+   ],
+   "motor_aufwand": "mittel",
+   "einsatz": [
+    "ganzes-kurzvideo"
+   ],
+   "zweck": [
+    "erklaeren",
+    "wissen"
+   ],
+   "branchen_passt": [
+    "bildung",
+    "technik"
+   ],
+   "branchen_nie": [
+    "mode-beauty",
+    "gastro"
+   ],
+   "abnahme": {
+    "shot_median_s": [
+     5,
+     45
+    ],
+    "schnitte_pro_s": [
+     0.0,
+     0.2
+    ],
+    "helligkeit": [
+     0.42,
+     0.66
+    ],
+    "farbigkeit": [
+     0.16,
+     0.4
+    ],
+    "lufs": [
+     -15,
+     -13
+    ]
+   },
+   "creator": "ja",
+   "spielraum": {
+    "palette": "nachbarn",
+    "schrift": "klasse",
+    "blitzbild_bilder": [
+     2,
+     2
+    ],
+    "stottern_wiederholungen": [
+     2,
+     2
+    ],
+    "push_in_prozent": [
+     2,
+     5
+    ],
+    "wackeln_faktor": [
+     0.0,
+     0.0
+    ],
+    "korn": [
+     0.0,
+     0.03
+    ],
+    "vignette": [
+     0.0,
+     0.2
+    ],
+    "beat_versatz_16tel": [
+     0,
+     0
+    ],
+    "textgroesse_prozent": [
+     -8,
+     8
+    ],
+    "textlage": "regel",
+    "musik": "bausteine"
+   },
+   "palettenrolle": {
+    "grund": "grund",
+    "text": "text",
+    "akzent": "akzent",
+    "dunkel": "tief",
+    "hell": "grund",
+    "licht": "grund"
+   },
+   "quelle": "Eigener Entwurf mit eigenem Quelltext; keine Vorlage, keine Motive, Texte oder Marken übernommen.",
+   "datei": "karten/formel-und-ablauf.md",
+   "nur_code": true
   },
   {
    "id": "formwandel-dunkel",
@@ -28561,6 +28715,168 @@
    "zeichen_motor": "anidoodle"
   },
   {
+   "id": "papierbuehne",
+   "name": "Papierbühne",
+   "familie": "scrapbook",
+   "kurz": "Bühne aus geschnittenen Papierlagen mit gedruckten Motiven, Faser, Schnittkante und warmen Schatten; Dinge wachsen und fallen auf Zweiern wie im Legetrick, zum Schluss breitet sich ein Papierkreis aus.",
+   "kern": [
+    "sechs Papierlagen mit eigenem Schatten in der Farbe der Welt",
+    "Bewegung auf Zweiern, bewegte Stücke wechseln leicht ihren Zuschnitt",
+    "gedruckte große Motive in wenigen Farben, das untere Drittel gefüllt"
+   ],
+   "energie": 2,
+   "format_quelle": "9:16",
+   "laenge_s": [
+    8,
+    20
+   ],
+   "bauweg": "handbau",
+   "stueck": "papierbuehne",
+   "messung": {
+    "shot_median_s": 9.6,
+    "schnitte_pro_s": 0.0,
+    "schnitte_verlauf": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "schnitt_auf_beat": "niedrig",
+    "lufs": "stumm gemessen",
+    "helligkeit": 0.603,
+    "kontrast": 0.174,
+    "farbigkeit": 0.254
+   },
+   "sollwerte": {
+    "lufs": -14
+   },
+   "schnittmuster_16tel": [
+    17,
+    13,
+    11,
+    8,
+    28
+   ],
+   "palette": {
+    "grund": "#8FB0B8",
+    "text": "#3A2417",
+    "akzent": "#E8B44F",
+    "papier": "#F3E8D1",
+    "gruen": "#5F7D43",
+    "erde": "#D09261",
+    "reif": "#4A3350"
+   },
+   "effekte": [
+    "papier",
+    "ausschnitt-kante",
+    "papierriss",
+    "klebeband-sticker",
+    "stop-motion",
+    "ebenen-parallaxe",
+    "vektor-kulisse",
+    "neu:papierkreis"
+   ],
+   "kamera": "Eine langsame Fahrt über alle sechs Lagen, jede verschiebt sich nach ihrer Tiefe; die Kamera läuft auf jedem Bild, die Figuren auf jedem zweiten.",
+   "ton": "Echte Papier- und Naturgeräusche: Hinlegen, Rascheln, ein satter kleiner Aufschlag; darunter höchstens ein leises akustisches Bett.",
+   "braucht": [
+    "illustrationen"
+   ],
+   "motor_aufwand": "mittel",
+   "einsatz": [
+    "ganzes-kurzvideo",
+    "intro",
+    "uebergang"
+   ],
+   "zweck": [
+    "stimmung",
+    "geschichte",
+    "marke-image",
+    "kinder"
+   ],
+   "branchen_passt": [
+    "lebensmittel-feinkost",
+    "handwerk",
+    "kinder-familie",
+    "tourismus",
+    "gastro"
+   ],
+   "branchen_nie": [
+    "finanzen"
+   ],
+   "abnahme": {
+    "shot_median_s": [
+     5,
+     45
+    ],
+    "schnitte_pro_s": [
+     0.0,
+     0.2
+    ],
+    "helligkeit": [
+     0.48,
+     0.72
+    ],
+    "farbigkeit": [
+     0.13,
+     0.37
+    ],
+    "lufs": [
+     -15,
+     -13
+    ]
+   },
+   "creator": "nein",
+   "creator_grund": "Handarbeit über Material, Papierränder und Klebeband sind der Kern",
+   "spielraum": {
+    "palette": "nachbarn",
+    "schrift": "klasse",
+    "blitzbild_bilder": [
+     2,
+     2
+    ],
+    "stottern_wiederholungen": [
+     2,
+     2
+    ],
+    "push_in_prozent": [
+     2,
+     5
+    ],
+    "wackeln_faktor": [
+     0.0,
+     0.0
+    ],
+    "korn": [
+     0.0,
+     0.03
+    ],
+    "vignette": [
+     0.0,
+     0.2
+    ],
+    "beat_versatz_16tel": [
+     0,
+     0
+    ],
+    "textgroesse_prozent": [
+     -8,
+     8
+    ],
+    "textlage": "regel",
+    "musik": "bausteine"
+   },
+   "palettenrolle": {
+    "grund": "grund",
+    "text": "text",
+    "akzent": "akzent",
+    "dunkel": "text",
+    "hell": "papier",
+    "licht": "papier"
+   },
+   "quelle": "Eigener Entwurf mit eigenem Quelltext; keine Vorlage, keine Motive, Texte oder Marken übernommen.",
+   "datei": "karten/papierbuehne.md",
+   "nur_code": true
+  },
+  {
    "id": "papierrand-outfit",
    "name": "Papierrand-Outfit",
    "familie": "scrapbook",
@@ -33888,6 +34204,163 @@
    "zeichen_motor": "zeichnen"
   },
   {
+   "id": "satz-mit-gewicht",
+   "name": "Satz mit Gewicht",
+   "familie": "kinetik-typo",
+   "kurz": "Ein kurzer Satz in großer Serifenschrift, drei Einstellungen über einer dunklen Wasserfläche; Wörter sind nur dann weich, wenn sie schnell sind, eine leuchtende Form bleibt stehen und verwandelt sich am Ende.",
+   "kern": [
+    "ein einziger kurzer Satz, groß gesetzt, höchstens drei Einstellungen",
+    "Unschärfe nur in Laufrichtung und nur solange das Wort fliegt",
+    "eine Form bleibt über alle Einstellungen stehen, nimmt Farbe an und verwandelt sich"
+   ],
+   "energie": 2,
+   "format_quelle": "9:16",
+   "laenge_s": [
+    7,
+    12
+   ],
+   "bauweg": "handbau",
+   "stueck": "satz-mit-gewicht",
+   "messung": {
+    "shot_median_s": 8.1,
+    "schnitte_pro_s": 0.0,
+    "schnitte_verlauf": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "schnitt_auf_beat": "niedrig",
+    "lufs": "stumm gemessen",
+    "helligkeit": 0.158,
+    "kontrast": 0.176,
+    "farbigkeit": 0.106
+   },
+   "sollwerte": {
+    "lufs": -14
+   },
+   "schnittmuster_16tel": [
+    16,
+    26,
+    39
+   ],
+   "palette": {
+    "grund": "#0D110A",
+    "text": "#FBF7EE",
+    "akzent": "#FFBE3C",
+    "licht": "#FFE9B0",
+    "tief": "#B5781A"
+   },
+   "effekte": [
+    "wort-auf-beat",
+    "titelkarte",
+    "bewegungsunschaerfe",
+    "formwandel",
+    "spiegelung",
+    "glow",
+    "ein-akzent",
+    "partikel",
+    "push-in",
+    "filmkorn"
+   ],
+   "kamera": "Kamera steht, die Schrift kommt je Einstellung 3 % näher; ein Schub nach links zwischen Einstellung eins und zwei.",
+   "ton": "Leises Flächenbett, ein weicher Tropfenklang genau auf den Treffer, ein Lufthauch auf Schub und Verwandlung; ohne Stimme oder mit einer ruhigen Stimme, die den Satz spricht.",
+   "braucht": [
+    "nur-typo"
+   ],
+   "motor_aufwand": "mittel",
+   "einsatz": [
+    "ganzes-kurzvideo",
+    "intro",
+    "hook"
+   ],
+   "zweck": [
+    "zitat",
+    "marke-image",
+    "stimmung"
+   ],
+   "branchen_passt": [
+    "bildung",
+    "musik-kultur",
+    "tourismus",
+    "lebensmittel-feinkost"
+   ],
+   "branchen_nie": [
+    "werkstatt-auto"
+   ],
+   "abnahme": {
+    "shot_median_s": [
+     5,
+     45
+    ],
+    "schnitte_pro_s": [
+     0.0,
+     0.2
+    ],
+    "helligkeit": [
+     0.04,
+     0.28
+    ],
+    "farbigkeit": [
+     0.0,
+     0.23
+    ],
+    "lufs": [
+     -15,
+     -13
+    ]
+   },
+   "creator": "ja",
+   "spielraum": {
+    "palette": "nachbarn",
+    "schrift": "klasse",
+    "blitzbild_bilder": [
+     2,
+     2
+    ],
+    "stottern_wiederholungen": [
+     2,
+     2
+    ],
+    "push_in_prozent": [
+     2,
+     5
+    ],
+    "wackeln_faktor": [
+     0.0,
+     0.0
+    ],
+    "korn": [
+     0.0,
+     0.03
+    ],
+    "vignette": [
+     0.0,
+     0.2
+    ],
+    "beat_versatz_16tel": [
+     0,
+     0
+    ],
+    "textgroesse_prozent": [
+     -8,
+     8
+    ],
+    "textlage": "regel",
+    "musik": "bausteine"
+   },
+   "palettenrolle": {
+    "grund": "grund",
+    "text": "text",
+    "akzent": "akzent",
+    "dunkel": "grund",
+    "hell": "text",
+    "licht": "licht"
+   },
+   "quelle": "Eigener Entwurf mit eigenem Quelltext; keine Vorlage, keine Motive, Texte oder Marken übernommen.",
+   "datei": "karten/satz-mit-gewicht.md",
+   "nur_code": true
+  },
+  {
    "id": "scan-bewegungsstudie",
    "name": "Scan-Bewegungsstudie",
    "familie": "glitch",
@@ -38745,6 +39218,163 @@
    "datei": "karten/stromlinie.md",
    "nur_code": true,
    "zeichen_motor": "zeichnen"
+  },
+  {
+   "id": "studio-3d",
+   "name": "Studio 3D",
+   "familie": "oberflaeche",
+   "kurz": "Ein Telefon steht in einem warmen Studio auf spiegelndem Boden, die Kamera fährt heran, jede Zeile auf dem Bildschirm bleibt scharf; große dunkle Schrift steht hinter dem Gerät im Raum.",
+   "kern": [
+    "echter Bildschirm auf einem gerechneten Gerät, kleine Schrift bleibt lesbar",
+    "Unschärfe und weiche Schatten aus vielen gemittelten Einzelbildern statt aus einem Filter",
+    "wenige große Wörter stehen im Raum, nicht auf dem Bild"
+   ],
+   "energie": 2,
+   "format_quelle": "9:16",
+   "laenge_s": [
+    6,
+    15
+   ],
+   "bauweg": "handbau",
+   "stueck": "studio-3d",
+   "messung": {
+    "shot_median_s": 9.0,
+    "schnitte_pro_s": 0.0,
+    "schnitte_verlauf": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "schnitt_auf_beat": "niedrig",
+    "lufs": "stumm gemessen",
+    "helligkeit": 0.54,
+    "kontrast": 0.184,
+    "farbigkeit": 0.088
+   },
+   "sollwerte": {
+    "lufs": -14
+   },
+   "schnittmuster_16tel": [
+    19,
+    16,
+    15,
+    5,
+    17
+   ],
+   "palette": {
+    "grund": "#A39A8C",
+    "text": "#1B1815",
+    "akzent": "#E8B27A",
+    "rahmen": "#B9B2A8",
+    "hell": "#F2EEE6"
+   },
+   "effekte": [
+    "3d-render",
+    "raum-typo",
+    "push-in",
+    "orbit",
+    "spiegelung",
+    "geringe-schaerfentiefe",
+    "bewegungsunschaerfe",
+    "ui-attrappe"
+   ],
+   "kamera": "Eine durchgehende Fahrt: weit, nah an den Bildschirm, wieder weit; das Gerät dreht sich dabei langsam mit, die Kamera kippt höchstens um 1 Grad.",
+   "ton": "Warmes, sauberes Bett, ein weicher Anschlag auf jeden Textwechsel, leises Wischen, wenn der Bildschirm rollt.",
+   "braucht": [
+    "3d"
+   ],
+   "motor_aufwand": "mittel",
+   "einsatz": [
+    "ganzes-kurzvideo",
+    "produkt",
+    "intro"
+   ],
+   "zweck": [
+    "produktwerbung",
+    "marke-image",
+    "event-teaser"
+   ],
+   "branchen_passt": [
+    "technik",
+    "bildung",
+    "finanzen",
+    "handwerk"
+   ],
+   "branchen_nie": [
+    "gastro"
+   ],
+   "abnahme": {
+    "shot_median_s": [
+     5,
+     45
+    ],
+    "schnitte_pro_s": [
+     0.0,
+     0.2
+    ],
+    "helligkeit": [
+     0.42,
+     0.66
+    ],
+    "farbigkeit": [
+     0.0,
+     0.21
+    ],
+    "lufs": [
+     -15,
+     -13
+    ]
+   },
+   "creator": "ja",
+   "spielraum": {
+    "palette": "nachbarn",
+    "schrift": "klasse",
+    "blitzbild_bilder": [
+     2,
+     2
+    ],
+    "stottern_wiederholungen": [
+     2,
+     2
+    ],
+    "push_in_prozent": [
+     2,
+     5
+    ],
+    "wackeln_faktor": [
+     0.0,
+     0.0
+    ],
+    "korn": [
+     0.0,
+     0.03
+    ],
+    "vignette": [
+     0.0,
+     0.2
+    ],
+    "beat_versatz_16tel": [
+     0,
+     0
+    ],
+    "textgroesse_prozent": [
+     -8,
+     8
+    ],
+    "textlage": "regel",
+    "musik": "bausteine"
+   },
+   "palettenrolle": {
+    "grund": "grund",
+    "text": "text",
+    "akzent": "akzent",
+    "dunkel": "text",
+    "hell": "hell",
+    "licht": "hell"
+   },
+   "quelle": "Eigener Entwurf mit eigenem Quelltext; keine Vorlage, keine Motive, Texte oder Marken übernommen.",
+   "datei": "karten/studio-3d.md",
+   "nur_code": false
   },
   {
    "id": "symbolfarbe",
@@ -45954,6 +46584,162 @@
    "datei": "karten/zeichendrucker.md",
    "nur_code": true,
    "zeichen_motor": "zeichnen"
+  },
+  {
+   "id": "zeig-die-sache",
+   "name": "Zeig die Sache",
+   "familie": "erklaerstimme",
+   "kurz": "Erklärfilm, der das Ding selbst zeigt: eine Maschine öffnet sich, dreht sich in den Querschnitt, Stoffe trennen sich vor den Augen; flache Papierfarben, Überschrift und Quelle oben, keine Textkarten.",
+   "kern": [
+    "das Ding selbst im Schnitt und in Bewegung statt Textkarten und Balken",
+    "jede Szene zeigt einen Vorgang mit Ursache und nennt ihre Quelle im Bild",
+    "Stoffe behalten im ganzen Film ihre Farbe"
+   ],
+   "energie": 2,
+   "format_quelle": "9:16",
+   "laenge_s": [
+    12,
+    40
+   ],
+   "bauweg": "handbau",
+   "stueck": "zeig-die-sache",
+   "messung": {
+    "shot_median_s": 15.0,
+    "schnitte_pro_s": 0.0,
+    "schnitte_verlauf": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "schnitt_auf_beat": "niedrig",
+    "lufs": "stumm gemessen",
+    "helligkeit": 0.697,
+    "kontrast": 0.216,
+    "farbigkeit": 0.16
+   },
+   "sollwerte": {
+    "lufs": -14
+   },
+   "schnittmuster_16tel": [
+    22,
+    34,
+    19,
+    18,
+    27
+   ],
+   "palette": {
+    "grund": "#E9DFC9",
+    "text": "#2A2620",
+    "akzent": "#D9A81E",
+    "stahl": "#AEB9BC",
+    "wasser": "#86B9CC",
+    "dunkel": "#3B464A",
+    "licht": "#FBF5E7"
+   },
+   "effekte": [
+    "schaubild",
+    "titelkarte",
+    "partikel",
+    "papier",
+    "push-in",
+    "masken-wechsel",
+    "neu:laengsschnitt",
+    "neu:hinweislinie"
+   ],
+   "kamera": "Fährt dem Vorgang nach: ganze Maschine, Nahfahrt an die Stelle, von der die Rede ist, am Ende wieder das Ganze. Wechsel in den Querschnitt durch Drehen der Maschine, nie durch Schnitt.",
+   "ton": "Eine ruhige Erzählstimme, ein Satz je Szene, darunter ein leises Bett; Geräusche nur vom gezeigten Ding (Surren, Rauschen, Tropfen).",
+   "braucht": [
+    "illustrationen"
+   ],
+   "motor_aufwand": "mittel",
+   "einsatz": [
+    "ganzes-kurzvideo"
+   ],
+   "zweck": [
+    "erklaeren",
+    "wissen"
+   ],
+   "branchen_passt": [
+    "bildung",
+    "technik",
+    "handwerk",
+    "lebensmittel-feinkost"
+   ],
+   "branchen_nie": [
+    "mode-beauty"
+   ],
+   "abnahme": {
+    "shot_median_s": [
+     5,
+     45
+    ],
+    "schnitte_pro_s": [
+     0.0,
+     0.2
+    ],
+    "helligkeit": [
+     0.58,
+     0.82
+    ],
+    "farbigkeit": [
+     0.04,
+     0.28
+    ],
+    "lufs": [
+     -15,
+     -13
+    ]
+   },
+   "creator": "ja",
+   "spielraum": {
+    "palette": "nachbarn",
+    "schrift": "klasse",
+    "blitzbild_bilder": [
+     2,
+     2
+    ],
+    "stottern_wiederholungen": [
+     2,
+     2
+    ],
+    "push_in_prozent": [
+     2,
+     5
+    ],
+    "wackeln_faktor": [
+     0.0,
+     0.0
+    ],
+    "korn": [
+     0.0,
+     0.03
+    ],
+    "vignette": [
+     0.0,
+     0.2
+    ],
+    "beat_versatz_16tel": [
+     0,
+     0
+    ],
+    "textgroesse_prozent": [
+     -8,
+     8
+    ],
+    "textlage": "regel",
+    "musik": "bausteine"
+   },
+   "palettenrolle": {
+    "grund": "grund",
+    "text": "text",
+    "akzent": "akzent",
+    "dunkel": "dunkel",
+    "hell": "licht",
+    "licht": "licht"
+   },
+   "quelle": "Eigener Entwurf mit eigenem Quelltext; keine Vorlage, keine Motive, Texte oder Marken übernommen.",
+   "datei": "karten/zeig-die-sache.md",
+   "nur_code": true
   },
   {
    "id": "zeitungscollage",

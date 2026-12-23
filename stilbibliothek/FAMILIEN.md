@@ -1,6 +1,6 @@
 # Stil-Familien
 
-> 289 Stil-Karten in 24 Familien. Eine Familie ist ein Stil mit Reglern; jede Karte darin ist eine Einstellung dieser Regler. Wer einen Look sucht, wählt zuerst die Familie (Wirkung, Einsatz), dann die Karte (genaue Zahlen, Rezept). Zahlen: Energie 1 ruhig bis 5 rasant, Median-Shot in Sekunden aus der Messung der Karten. Stand 17.10.2026.
+> 294 Stil-Karten in 24 Familien. Eine Familie ist ein Stil mit Reglern; jede Karte darin ist eine Einstellung dieser Regler. Wer einen Look sucht, wählt zuerst die Familie (Wirkung, Einsatz), dann die Karte (genaue Zahlen, Rezept). Zahlen: Energie 1 ruhig bis 5 rasant, Median-Shot in Sekunden aus der Messung der Karten. Stand 23.12.2026.
 
 | Familie | Karten | Energie | Median-Shot | Trägt vor allem |
 |---|---:|---|---|---|
@@ -9,7 +9,7 @@
 | [musikvideo](#musikvideo) | 9 | 3 bis 5 | 0,13 bis 0,5 s | Performance, Lied |
 | [aura-portrait](#aura-portrait) | 9 | 2 bis 5 | 0,1 bis 0,6 s | eine Hauptfigur, Selbstbild |
 | [auto-beat](#auto-beat) | 9 | 3 bis 5 | 0,3 bis 0,7 s | Fahrzeug, Tempo |
-| [scrapbook](#scrapbook) | 8 | 2 bis 4 | 0,1 bis 4 s | Alltag, Erinnerung, Handarbeit |
+| [scrapbook](#scrapbook) | 9 | 2 bis 4 | 0,1 bis 9,6 s | Alltag, Erinnerung, Handarbeit |
 | [filmlook](#filmlook) | 7 | 2 bis 5 | 0,13 bis 9 s | Stimmung, Kino-Gefühl |
 | [glitch](#glitch) | 6 | 2 bis 5 | 0,1 bis 0,9 s | Technik, Analyse, Kontrolle |
 | [zeichentrick](#zeichentrick) | 5 | 3 bis 5 | 0,2 bis 1,5 s | Comic, Manga, Pop-Art |
@@ -17,11 +17,11 @@
 | [werbespot](#werbespot) | 3 | 2 bis 4 | 0,2 bis 0,7 s | ein Produkt |
 | [malerei](#malerei) | 4 | 2 | 0,75 bis 2,7 s | Erzählung, Geschichte, Kunst, Zitat |
 | [kopierer](#kopierer) | 3 | 5 | 0,17 bis 0,25 s | Schlagkraft, Ansage |
-| [erklaerstimme](#erklaerstimme) | 4 | 2 bis 3 | 6,8 bis 42 s (Bildereignis alle 0,9 bis 7 s) | Erklären, Wissen, Ratgeber |
-| [kinetik-typo](#kinetik-typo) | 3 | 3 bis 5 | 0,4 bis 1,6 s | Wort, Stimme, Text |
+| [erklaerstimme](#erklaerstimme) | 6 | 2 bis 3 | 6,8 bis 42 s (Bildereignis alle 0,9 bis 7 s) | Erklären, Wissen, Ratgeber |
+| [kinetik-typo](#kinetik-typo) | 4 | 2 bis 5 | 0,4 bis 8,1 s | Wort, Stimme, Text |
 | [bewegung](#bewegung) | 2 | 2 bis 4 | 0,4 bis 14 s | eine Bewegungs-Idee |
 | [3d-objekt](#3d-objekt) | 6 | 2 bis 4 | 0,2 bis 5,6 s, Sollwert 12 bis 14 s (3D-Kino-Motor) | ein Objekt im Raum |
-| [oberflaeche](#oberflaeche) | 2 | 2 bis 3 | 0,2 bis 2,4 s | Bildschirm, Web, App |
+| [oberflaeche](#oberflaeche) | 3 | 2 bis 3 | 0,2 bis 9 s | Bildschirm, Web, App |
 | [vorspann](#vorspann) | 1 | 2 | 1,1 s | Titel, Einstieg |
 | [produktspot](#produktspot) | 4 | 2 bis 4 | 1 bis 3,5 s | ein echtes Produkt mit Preis und Shop |
 | [strichzeichnung](#strichzeichnung) | 32 | 1 bis 4 | Sollwert 8 bis 8 s (Zeichen-Motor) | Erzählung, Wissen, Handwerk, Ruhe |
@@ -57,7 +57,7 @@ Fahrzeuge im Takt: Lack, Licht, Geschwindigkeit, Makros von Details. Fast immer 
 ## scrapbook
 Handgemachtes über echtem Material: Papierränder, Sticker, Kritzel, Marker, Collage, Zine-Raster. Die Kamera steht meist, die Hand ist die Bewegung. **Regler:** Material (Fotos, Alltagsvideo, Mode-Footage), Handarbeit (Kugelschreiber, Marker, Ölkreide, Zeitungsausschnitt, Papiertheater), Farbe (Pastell bis satte Druckfarben), Tempo (Fotos im Viertel bis Kochen auf Zweiern). **Einsatz:** Alltag, Erinnerung, Familie, Rezepte, persönliche Geschichten.
 **Creator-Modus:** gesperrt (Handarbeit über Material: Papierränder, Sticker, Klebeband, Collage sind der Kern). **Spielraum (Standard der Familie):** Palette eine der drei Hauspaletten; Schrift Paar innerhalb der Klasse; Blitzbild 2 bis 4 Bilder; Push-in 3 bis 8 %; Korn 0.045 bis 0.075; Vignette 0.3 bis 0.5; Beat-Versatz 0 bis 1 Sechzehntel; Textgröße -10 bis +10 %. Einzelwerte je Karte im Kopfblock `spielraum`.
-[fotostapel-weissraum](karten/fotostapel-weissraum.md) · [kiez-kritzel](karten/kiez-kritzel.md) · [marker-rotoskop](karten/marker-rotoskop.md) · [mixed-media-zwoelfer](karten/mixed-media-zwoelfer.md) · [papierrand-outfit](karten/papierrand-outfit.md) · [sticker-flimmern](karten/sticker-flimmern.md) · [vorhang-buehne](karten/vorhang-buehne.md) · [zine-raster](karten/zine-raster.md)
+[fotostapel-weissraum](karten/fotostapel-weissraum.md) · [kiez-kritzel](karten/kiez-kritzel.md) · [marker-rotoskop](karten/marker-rotoskop.md) · [mixed-media-zwoelfer](karten/mixed-media-zwoelfer.md) · [papierrand-outfit](karten/papierrand-outfit.md) · [sticker-flimmern](karten/sticker-flimmern.md) · [vorhang-buehne](karten/vorhang-buehne.md) · [zine-raster](karten/zine-raster.md) · [papierbuehne](karten/papierbuehne.md)
 
 ## filmlook
 Ein Farblook und eine Textur tragen das Stück: Korn, Vignette, Gegenlicht, weiche Lichter. Der Schnitt dient der Stimmung. **Regler:** Farbe (Grünstich, Petrol, Petrol und Gold, Rot-Magenta, Neunziger-Rot), Träger (Camcorder, 16 mm, 35 mm, Filmband im Hochformat), Tempo (lange Eröffnung bis fünf Wechsel je Sekunde). **Einsatz:** Geschichten, Stimmungsclips, Rückblicke, ruhige Kanäle.
@@ -96,13 +96,13 @@ Fotokopie: Zweiton oder grobes Grau, Stempel, Kritzel, eine Akzentfarbe, Sechzeh
 
 ## kinetik-typo
 Das Wort ist das Bild: jedes Schlüsselwort als Typo, synchron zu Stimme oder Lied. **Regler:** Quelle (gesprochener Essay oder Liedzeilen), Schrift (schmale Versalien, 3D-Grotesk), Grund (Kinobild, Farbfelder). **Einsatz:** Zitate, Erklärungen, Weisheit, Lyric-Clips.
-**Creator-Modus:** 1 frei, 2 eingeschränkt (ohne die Kennungen aus `creator_ohne`). **Spielraum (Standard der Familie):** Palette eine der drei Hauspaletten; Schrift Paar innerhalb der Klasse; Blitzbild 2 bis 4 Bilder; Push-in 3 bis 8 %; Korn 0.045 bis 0.075; Vignette 0.3 bis 0.5; Beat-Versatz 0 bis 1 Sechzehntel; Textgröße -5 bis +5 %. Einzelwerte je Karte im Kopfblock `spielraum`.
-[essay-wortbild](karten/essay-wortbild.md) · [nummern-lyrik](karten/nummern-lyrik.md) · [umkehrwort-monolog](karten/umkehrwort-monolog.md)
+**Creator-Modus:** 2 frei, 2 eingeschränkt (ohne die Kennungen aus `creator_ohne`). **Spielraum (Standard der Familie):** Palette eine der drei Hauspaletten; Schrift Paar innerhalb der Klasse; Blitzbild 2 bis 4 Bilder; Push-in 3 bis 8 %; Korn 0.045 bis 0.075; Vignette 0.3 bis 0.5; Beat-Versatz 0 bis 1 Sechzehntel; Textgröße -5 bis +5 %. Einzelwerte je Karte im Kopfblock `spielraum`.
+[essay-wortbild](karten/essay-wortbild.md) · [nummern-lyrik](karten/nummern-lyrik.md) · [umkehrwort-monolog](karten/umkehrwort-monolog.md) · [satz-mit-gewicht](karten/satz-mit-gewicht.md)
 
 ## erklaerstimme
 Eine Stimme erklärt, das Bild illustriert Satz für Satz, Untertitel laufen wortgenau mit. Harte Schnitte sind selten; der Takt kommt aus Bildereignissen auf den Schlüsselwörtern (Symbol springt auf, Wort wechselt, Etikett zeichnet sich) und aus der Stimme selbst. **Regler:** Bühne (feste Erzählerfigur auf Weiß, Symbolbühne je Satz auf Farbwelt, Glaskörper im Dunkeln mit Akten- und Messebene), Wortbild (Häppchen mit Aktivwort in Farbe oder Kasten, einzelnes Wort mittig), Tempo der Stimme (1,9 bis 3,5 Wörter je Sekunde), Bett (keins bis dicht). **Einsatz:** Erklärvideos, Wissens- und Psychologie-Stücke, Ratgeber-Reihen, Fallgeschichten. Baustein dafür: `WortSpur` (Untertitel nach Wortzeiten), dazu `Hinweis` für Zeigelinien.
-**Creator-Modus:** 2 frei, 2 eingeschränkt (ohne die Kennungen aus `creator_ohne`). **Spielraum (Standard der Familie):** Palette eine der drei Hauspaletten; Schrift Paar innerhalb der Klasse; Blitzbild 2 bis 3 Bilder; Push-in 2 bis 5 %; Korn 0.045 bis 0.075; Vignette 0.3 bis 0.5; Beat-Versatz 0 bis 0 Sechzehntel; Textgröße -10 bis +10 %. Einzelwerte je Karte im Kopfblock `spielraum`.
-[glasroentgen-akte](karten/glasroentgen-akte.md) · [neon-symbolbuehne](karten/neon-symbolbuehne.md) · [strichfigur-erklaerer](karten/strichfigur-erklaerer.md) · [whiteboard-hand](karten/whiteboard-hand.md)
+**Creator-Modus:** 4 frei, 2 eingeschränkt (ohne die Kennungen aus `creator_ohne`). **Spielraum (Standard der Familie):** Palette eine der drei Hauspaletten; Schrift Paar innerhalb der Klasse; Blitzbild 2 bis 3 Bilder; Push-in 2 bis 5 %; Korn 0.045 bis 0.075; Vignette 0.3 bis 0.5; Beat-Versatz 0 bis 0 Sechzehntel; Textgröße -10 bis +10 %. Einzelwerte je Karte im Kopfblock `spielraum`.
+[glasroentgen-akte](karten/glasroentgen-akte.md) · [neon-symbolbuehne](karten/neon-symbolbuehne.md) · [strichfigur-erklaerer](karten/strichfigur-erklaerer.md) · [whiteboard-hand](karten/whiteboard-hand.md) · [zeig-die-sache](karten/zeig-die-sache.md) · [formel-und-ablauf](karten/formel-und-ablauf.md)
 
 ## bewegung
 Eine einzige Bewegungs-Idee trägt das Stück: Klone bleiben stehen, das Bildfenster tanzt. **Regler:** Idee, Tempo, Grund (weißes Studio, Schwarz). **Einsatz:** Loops, Übergänge, Hingucker.
@@ -116,15 +116,13 @@ Ein gerendertes oder reales Objekt im Raum, die Kamera umkreist es oder zeigt nu
 
 ## oberflaeche
 Eine Bedienoberfläche ist die Bühne: Webseite, App, Nullerjahre-Web. **Regler:** Epoche (heutige Pastell-Webseite, Nullerjahre-Vektor), Bruch (Kippen in Blitzlicht). **Einsatz:** KI- und Technikthemen, Online-Shop, digitale Produkte.
-**Creator-Modus:** 2 eingeschränkt (ohne die Kennungen aus `creator_ohne`). **Spielraum (Standard der Familie):** Palette eine der drei Hauspaletten; Schrift Paar innerhalb der Klasse; Blitzbild 2 bis 4 Bilder; Push-in 3 bis 8 %; Korn 0.0 bis 0.03; Vignette 0.0 bis 0.2; Beat-Versatz 0 bis 1 Sechzehntel; Textgröße -10 bis +10 %. Einzelwerte je Karte im Kopfblock `spielraum`.
-[vektorweiss-zweitausend](karten/vektorweiss-zweitausend.md) · [webshop-blitzlicht](karten/webshop-blitzlicht.md)
+**Creator-Modus:** 1 frei, 2 eingeschränkt (ohne die Kennungen aus `creator_ohne`). **Spielraum (Standard der Familie):** Palette eine der drei Hauspaletten; Schrift Paar innerhalb der Klasse; Blitzbild 2 bis 4 Bilder; Push-in 3 bis 8 %; Korn 0.0 bis 0.03; Vignette 0.0 bis 0.2; Beat-Versatz 0 bis 1 Sechzehntel; Textgröße -10 bis +10 %. Einzelwerte je Karte im Kopfblock `spielraum`.
+[vektorweiss-zweitausend](karten/vektorweiss-zweitausend.md) · [webshop-blitzlicht](karten/webshop-blitzlicht.md) · [studio-3d](karten/studio-3d.md)
 
 ## vorspann
 Klassischer Filmvorspann aus Silhouetten, Druckflächen und tanzenden Lettern. **Einsatz:** Serien-Intro, Kanal-Vorspann.
 **Creator-Modus:** frei, alle Karten würfelbar. **Spielraum (Standard der Familie):** Palette eine der drei Hauspaletten; Schrift Paar innerhalb der Klasse; Blitzbild 2 bis 4 Bilder; Push-in 3 bis 8 %; Korn 0.045 bis 0.075; Vignette 0.3 bis 0.5; Beat-Versatz 0 bis 1 Sechzehntel; Textgröße -10 bis +10 %. Einzelwerte je Karte im Kopfblock `spielraum`.
 [silhouetten-vorspann](karten/silhouetten-vorspann.md)
-
-Nachtrag 17.10.2026, kinetik-typo: dritte Karte [umkehrwort-monolog](karten/umkehrwort-monolog.md), ein Wort zur Zeit in Umkehrfarbe (Differenz) synchron zu einer schnellen Stimme, harte Szenenwechsel auf Wortanfängen über bunter Trickwelt, Energie 3, Median-Shot 3,2 s. Familie kinetik-typo, weil das gesprochene Wort selbst das Bild ist (nicht Untertitel zu einer Erklärung wie in erklaerstimme).
 
 ## produktspot
 Werbehandwerk für den häufigsten Kundenauftrag statt Stil-Nachbau: das echte, freigestellte Produktfoto des Kunden (`starter/werkzeuge/freistellen.py`), sein Logo, Preis, Merkmale und eine Handlungsaufforderung, in genau den Markenfarben (drei Rollen grund, text, akzent; Flächen und Licht leitet der Motor selbst ab). Wenige große Wörter, Schlusskarte mit Logo, Knopf und Webadresse. Seit 05.11.2026, entstanden nach einem Kundentest, in dem gewürfelte Stil-Nachbauten für eine Werkstatt-Produktwerbung nicht trugen. **Regler:** Energie (produkt-buehne und detail-zoom ruhig, vorher-nachher erklärend, angebots-ticker laut und schnell), Hook als Frage oder Problemwort, Preis ja oder nein, Dringlichkeit nur wenn sie stimmt, heller oder dunkler Grund aus den Markenfarben, Hintergrundfoto, Bild für die alte Seite oder reine Schrift. **Einsatz:** Produktwerbung, Angebot, Shop-Neuheit; Werkstatt, Handwerk, Technik, Feinkost, Gastro. Bei Lebensmitteln nur Angaben vom Etikett, keine Vergleiche ohne Beleg.

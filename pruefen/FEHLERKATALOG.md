@@ -79,6 +79,14 @@
 - Geteilter Arbeitsordner: jede Hilfsdatei mit einem Präfix je Stück.
 - Messbilder und Sperrdateien gehören nicht in einen Cloud-Ordner. `video_schauen.py` legt Videokopie, Taktbilder, Einzelbilder und WAV in einen Cache außerhalb (Umgebungsvariable `VIDEO_SCHAUEN_CACHE`), sobald der Messordner in einem Cloud-Spiegel liegt (Google Drive, OneDrive, Dropbox, iCloud); im Projekt bleiben nur Bericht, Bögen und Zahlen. Prüfbilder des Prüfers liegen im Projekt unter `pruef/`.
 
+## Nachtrag: Erklären, Formeln, Glas (Stand 23.12.2026)
+
+- Quelle und Hinweis bekommen einen festen freien Platz unter der Überschrift. Unten im Bild verdecken sie bei Nahfahrten genau das, worum es geht.
+- Zwei Formeln oder Zahlen, die man vergleichen soll, stehen fertig mindestens 2 s nebeneinander, bevor etwas weitergeht.
+- Kopien von Zeichen nie durch eine andere Textzeile fahren lassen: Unterwegs stehen Buchstaben doppelt. Die Zeichen erscheinen am eigenen Platz, von links nach rechts.
+- Ein Ding nicht über seinen Umriss in ein sehr verschiedenes anderes verwandeln, das zerfällt in Brocken. Besser: hinfliegen, schrumpfen, verblassen, und das Neue blendet am Ziel ein.
+- Klares Glas braucht Licht von unten oder hinten und einen dunklen, kühlen Grund. Nie an der groben Probe beurteilen, immer am Standbild in Endgröße.
+
 ## Creator-Programm (TikTok): Kanäle mit `creator_modus: tiktok`
 
 Am 31.10.2026 wurde das erste Maschinen-Video eines Kanals im TikTok-Creator-Programm sofort als „nicht original“ disqualifiziert. TikTok nannte „Wasserzeichen, Logos, Symbole oder zugeschnittene Rahmen“ und KI-generierte Inhalte. Das Video trug den Collage-Look: ausgeschnittene Figuren mit weißem Rand, Bild im Bild, gepunktete Flächen, Karaoke-Text. Die älteren ganzflächigen KI-Videos desselben Kanals liefen ohne Meldung. Fünf Verstöße in 30 Tagen, und der Kanal fliegt aus dem Programm. Darum gilt in diesen Kanälen jeder der fünf Befunde als Blocker:

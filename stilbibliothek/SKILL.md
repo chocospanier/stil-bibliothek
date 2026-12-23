@@ -1,6 +1,6 @@
 ---
 name: stilbibliothek
-description: Baut ein Kurzvideo in einem von 289 beschriebenen Video-Stilen (Lookbook, Noir, Kopierer, Glitch, Scrapbook, Musikvideo, Kinetik-Typo, Erklärstimme, dazu gezeichnete und gemalte Stile aus Zeichen-Motoren und mehr) mit einem Code-Motor wie Remotion. Nutzen, wenn jemand ein Video „im Stil von …“, einen Trailer, Hook, Intro oder Edit mit bestimmtem Look will, einen passenden Look für ein Thema sucht oder einen fertigen Render gegen einen Stil prüfen will.
+description: Baut ein Kurzvideo in einem von 294 beschriebenen Video-Stilen (Lookbook, Noir, Kopierer, Glitch, Scrapbook, Musikvideo, Kinetik-Typo, Erklärstimme, dazu gezeichnete und gemalte Stile aus Zeichen-Motoren und mehr) mit einem Code-Motor wie Remotion. Nutzen, wenn jemand ein Video „im Stil von …“, einen Trailer, Hook, Intro oder Edit mit bestimmtem Look will, einen passenden Look für ein Thema sucht oder einen fertigen Render gegen einen Stil prüfen will.
 ---
 
 # Stil-Bibliothek benutzen

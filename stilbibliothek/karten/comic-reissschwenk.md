@@ -103,7 +103,7 @@ Ein Musikvideo aus Comic-Standbildern, das sich wie eine Kamerafahrt durch ein H
 - **Ausklang (24 bis 35 s):** Figur mit Fingerpistolen, Nahaufnahme, Gitarren- und Schrei-Bild mit Blitz, Figur mit Sprechblase, dann zwei Paare gehen vor der Streifenwand vorbei, Wischer, Schwarz.
 
 ## Schnittmuster
-Bauplan für 19 s in Sekunden (der Stil schneidet nicht auf Sechzehntel, sondern wechselt ungefähr jede Sekunde mit einem Wischer). Wechsel auf die Taktanfänge eines Stücks um 90 BPM legen (ein Takt 2,67 s, ein halber 1,33 s).
+Bauplan für 19 s in Sekunden (die Karte verlangt 20 bis 40 s: für ein fertiges Stück um mindestens einen Takt verlängern; der Stil schneidet nicht auf Sechzehntel, sondern wechselt ungefähr jede Sekunde mit einem Wischer). Wechsel auf die Taktanfänge eines Stücks um 90 BPM legen (ein Takt 2,67 s, ein halber 1,33 s).
 
 | Slot | Sekunden | Bildtyp | Übergang | Ton |
 |---|---|---|---|---|

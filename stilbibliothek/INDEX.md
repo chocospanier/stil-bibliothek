@@ -1,6 +1,6 @@
 # Stil-Bibliothek: Index
 
-289 Stil-Karten in 24 Familien. Maschinenlesbar: `index.json`.
+294 Stil-Karten in 24 Familien. Maschinenlesbar: `index.json`.
 
 So liest man die Felder: `braucht` heißt „eins davon reicht“; ob das eigene Material trägt, entscheidet der Kern der Karte (Beispiel: ein Kern ohne Fotos lässt sich mit Illustrationen oder nur Typo bauen). `abnahme` gilt im Format der Quelle (`format_quelle`). Formatfest sind Schnitte je Sekunde, Shot-Median und LUFS; Helligkeit und Farbigkeit dürfen im Hochformat um 0,03 höher liegen, außer die Karte hat einen eigenen Block `abnahme_9x16`. Gemessen wird mit `starter/werkzeuge/abnahme.py`.
 
@@ -282,7 +282,7 @@ Filtern: `python -I werkzeuge/bibliothek_index.py --filter braucht=nur-typo moto
 | [Pastell-Ornamentschleife](karten/pastell-ornamentschleife.md) | Weiche Nahaufnahmen einer Sängerin in milchigem Lavendel und Eisblau, umrankt von weißen Linienornamenten (Ranken, Schmetterlinge, Noten, Notenlinien), getrennt von Weißblüten; die zweite Hälfte wiederholt die erste Bildfolge wie eine Schleife. | 3 | mittel | musikvideo, portrait, hook, uebergang |
 | [Violett-Lyric im Duoton](karten/violett-lyric-duoton.md) | Kinetisches Lyric-Video in Violett und Fast-Schwarz: eine freigestellte Sängerin im Duoton, riesige fette Versalwörter hinter ihr, kursive Serifenwörter mit Bewegungsunschärfe, Buchstaben als Fenster ins Video und magentafarbene Kreise statt der Os. | 3 | mittel | musikvideo, ganzes-kurzvideo, hook |
 
-## scrapbook (8)
+## scrapbook (9)
 
 | Karte | kurz | Energie | Aufwand | Einsatz |
 |---|---|---:|---|---|
@@ -293,6 +293,7 @@ Filtern: `python -I werkzeuge/bibliothek_index.py --filter braucht=nur-typo moto
 | [Marker-Rotoskop](karten/marker-rotoskop.md) | Ruhiges Mode-Footage in Naturfarben, über das ein einziger orangeroter Marker Ringe, Wellen und Konturen um die Figur zeichnet, unterbrochen von kurzen Papier- und Duoton-Einschüben. | 3 | mittel | ganzes-kurzvideo, portrait, produkt, musikvideo |
 | [Papierrand-Outfit](karten/papierrand-outfit.md) | Klare Tageslichtfotos einer Person in wechselnden Outfits, jedes Bild mit weißem Papierrand, kippenden Polaroid-Rahmen und blauer Kugelschreiber-Notiz, im Achtel geschnitten. | 3 | klein | hook, ganzes-kurzvideo, produkt, portrait |
 | [Fotostapel im Weißraum](karten/fotostapel-weissraum.md) | Analoge Blitzfotos landen im Viertel-Takt auf einer leeren weißen Seite und stapeln sich, darüber steht die ganze Zeit eine kleine gelbe Serifenzeile in der Bildmitte. | 2 | klein | ganzes-kurzvideo, portrait, intro |
+| [Papierbühne](karten/papierbuehne.md) | Bühne aus geschnittenen Papierlagen mit gedruckten Motiven, Faser, Schnittkante und warmen Schatten; Dinge wachsen und fallen auf Zweiern wie im Legetrick, zum Schluss breitet sich ein Papierkreis aus. | 2 | mittel | ganzes-kurzvideo, intro, uebergang |
 | [Vorhang-Bühne](karten/vorhang-buehne.md) | Ein Papiertheater auf Cremepapier, rosa Samtvorhänge öffnen und schließen kleine Bühnen mit ausgeschnittenen Figuren, Sprechblasen-Stickern und Goldrahmen. | 2 | mittel | intro, trailer, portrait, ganzes-kurzvideo |
 
 ## filmlook (7)
@@ -318,6 +319,17 @@ Filtern: `python -I werkzeuge/bibliothek_index.py --filter braucht=nur-typo moto
 | [Lamellen-Goldstunde](karten/lamellen-goldstunde.md) ✎ `kino3d` | Ein Ding auf dem Tisch im warmen Abendlicht, das durch Lamellen fällt; Lichtschächte im Staub, die Kamera gleitet heran. | 2 | mittel | ganzes-kurzvideo, produkt, intro |
 | [Lampenkegel bei Nacht](karten/lampenkegel-nacht.md) ✎ `kino3d` | Nachts auf dem Schreibtisch: eine Schirmlampe wirft einen warmen Kegel auf ein einzelnes Ding, ringsum ist es dunkel und kühl. | 2 | mittel | ganzes-kurzvideo, intro, produkt |
 
+## erklaerstimme (6)
+
+| Karte | kurz | Energie | Aufwand | Einsatz |
+|---|---|---:|---|---|
+| [Glasröntgen-Akte](karten/glasroentgen-akte.md) | Ein Wissens-Erklärer als Fallgeschichte im Dunkeln, gläserne Röntgenkörper als Motiv, darüber eine Akten- und Messebene aus Karteikarte, Stempelkästen, Zeigelinien und getippten Mono-Zeilen, unten eine Untertitel-Pille mit dem gesprochenen Wort im Cyan-Kasten. | 3 | mittel | ganzes-kurzvideo, hook, trailer |
+| [Strichfigur-Erklärer](karten/strichfigur-erklaerer.md) | Eine gezeichnete Strichfigur mit rundem Kopf steht links auf leerem Weiß und spricht schnell, rechts springt zu jedem Schlüsselwort ein Symbol auf, über dem Kopf laufen Wort-Untertitel mit rotem Aktivwort. | 3 | klein | ganzes-kurzvideo, hook |
+| [Formel und Ablauf](karten/formel-und-ablauf.md) | Eine Formel entsteht aus dem Bild: Der Pfeil wird zum Formelzeichen, der Würfel zur Dichte, der Tropfen zum Volumen; heller Papiergrund, saubere Schrift, die Szene darunter läuft weiter. | 2 | mittel | ganzes-kurzvideo |
+| [Neon-Symbolbühne](karten/neon-symbolbuehne.md) | Ein ruhig gesprochener Wissens-Monolog, je Satz eine leuchtende Vektorbühne mit einem einzigen Symbol in der Mitte, darüber jedes betonte Wort einzeln groß in Farbe, die sich aus dem Grund umkehrt, alles unter feinen Röhrenzeilen. | 2 | mittel | ganzes-kurzvideo, intro |
+| [Whiteboard mit zeichnender Hand](karten/whiteboard-hand.md) ✎ `handzeichnung` | Eine Hand mit schwarzem Marker schreibt und zeichnet Strich für Strich auf eine große weiße Tafel, die Kamera fährt mit der Erklärung von Gruppe zu Gruppe und zieht am Schluss zurück, bis die ganze Tafel als Landkarte des Gedankens zu sehen ist. | 2 | klein | ganzes-kurzvideo, hook, intro |
+| [Zeig die Sache](karten/zeig-die-sache.md) | Erklärfilm, der das Ding selbst zeigt: eine Maschine öffnet sich, dreht sich in den Querschnitt, Stoffe trennen sich vor den Augen; flache Papierfarben, Überschrift und Quelle oben, keine Textkarten. | 2 | mittel | ganzes-kurzvideo |
+
 ## glitch (6)
 
 | Karte | kurz | Energie | Aufwand | Einsatz |
@@ -339,14 +351,14 @@ Filtern: `python -I werkzeuge/bibliothek_index.py --filter braucht=nur-typo moto
 | [Trickstil-Mixtape](karten/trickstil-mixtape.md) | Eine Heldin und ihre Gegner springen von Schnitt zu Schnitt zwischen 3D-Trickfilm, Bleistift-Zeichentrick, Knete und Comic, verbunden durch Kraft-Effekte, Fenster und große Wörter im Gesangstakt. | 4 | mittel | musikvideo, trailer, hook, ganzes-kurzvideo |
 | [Comic-Reißschwenk](karten/comic-reissschwenk.md) | Ein Ensemble aus Pop-Manga-Figuren in Gelb, Orange und Schwarz mit Rasterpunkten und Strahlenkränzen, verbunden durch verwischte Reißschwenks und Durchflüge statt Schnitte. | 3 | mittel | musikvideo, intro, ganzes-kurzvideo, trailer |
 
-## erklaerstimme (4)
+## kinetik-typo (4)
 
 | Karte | kurz | Energie | Aufwand | Einsatz |
 |---|---|---:|---|---|
-| [Glasröntgen-Akte](karten/glasroentgen-akte.md) | Ein Wissens-Erklärer als Fallgeschichte im Dunkeln, gläserne Röntgenkörper als Motiv, darüber eine Akten- und Messebene aus Karteikarte, Stempelkästen, Zeigelinien und getippten Mono-Zeilen, unten eine Untertitel-Pille mit dem gesprochenen Wort im Cyan-Kasten. | 3 | mittel | ganzes-kurzvideo, hook, trailer |
-| [Strichfigur-Erklärer](karten/strichfigur-erklaerer.md) | Eine gezeichnete Strichfigur mit rundem Kopf steht links auf leerem Weiß und spricht schnell, rechts springt zu jedem Schlüsselwort ein Symbol auf, über dem Kopf laufen Wort-Untertitel mit rotem Aktivwort. | 3 | klein | ganzes-kurzvideo, hook |
-| [Neon-Symbolbühne](karten/neon-symbolbuehne.md) | Ein ruhig gesprochener Wissens-Monolog, je Satz eine leuchtende Vektorbühne mit einem einzigen Symbol in der Mitte, darüber jedes betonte Wort einzeln groß in Farbe, die sich aus dem Grund umkehrt, alles unter feinen Röhrenzeilen. | 2 | mittel | ganzes-kurzvideo, intro |
-| [Whiteboard mit zeichnender Hand](karten/whiteboard-hand.md) ✎ `handzeichnung` | Eine Hand mit schwarzem Marker schreibt und zeichnet Strich für Strich auf eine große weiße Tafel, die Kamera fährt mit der Erklärung von Gruppe zu Gruppe und zieht am Schluss zurück, bis die ganze Tafel als Landkarte des Gedankens zu sehen ist. | 2 | klein | ganzes-kurzvideo, hook, intro |
+| [Nummern-Lyrik](karten/nummern-lyrik.md) | Liedzeilen als riesige 3D- und Grotesk-Typo über Fotos, nummerierte Kapitel auf satten Farbfeldern, Schallplatten, Chatblasen und Kalender-Widgets, alles in schnellen Schwenks und Drehungen auf einem sehr lauten Rap-Beat. | 5 | mittel | musikvideo, trailer, hook |
+| [Essay-Wortbild](karten/essay-wortbild.md) | Ein gesprochener Kurz-Essay, bei dem jedes Schlüsselwort als Typo ins Kinobild gesetzt wird, schmale rote Versalien hinter der Person, feine weiße Wörter frei im Raum, Schrift im Kreis und Handschrift, die sich zeichnet. | 3 | mittel | ganzes-kurzvideo, intro, trailer, portrait |
+| [Umkehrwort-Monolog](karten/umkehrwort-monolog.md) | Eine schnelle Stimme spricht einen Gedanken, und genau das gesprochene Wort steht riesig in Versalien in der Bildmitte, eins nach dem anderen hart getauscht, in der Umkehrfarbe des Bildes darunter, über einer sehr bunten, flachen Trickwelt, die alle drei Sekunden auf einem Wortanfang wechselt. | 3 | mittel | ganzes-kurzvideo, hook, intro |
+| [Satz mit Gewicht](karten/satz-mit-gewicht.md) | Ein kurzer Satz in großer Serifenschrift, drei Einstellungen über einer dunklen Wasserfläche; Wörter sind nur dann weich, wenn sie schnell sind, eine leuchtende Form bleibt stehen und verwandelt sich am Ende. | 2 | mittel | ganzes-kurzvideo, intro, hook |
 
 ## malerei (4)
 
@@ -375,14 +387,6 @@ Filtern: `python -I werkzeuge/bibliothek_index.py --filter braucht=nur-typo moto
 | [Lichtkegel-Sammlung](karten/lichtkegel-sammlung.md) | Ein Beobachtungsbogen auf Weiß kippt nach Farbblitzen in einen weißen Lichtkegel im Sternenhimmel, darin schwebt die Figur in wechselnden Outfits als nummeriertes Fundstück, bis die Sammlung komplett ist. | 3 | mittel | ganzes-kurzvideo, hook, produkt, portrait |
 | [Glieder-Fächer](karten/glieder-faecher.md) | Eine ruhige, realistisch gefilmte Figur, aus der in jeder Szene etwas Unmögliches wächst, zusätzliche Arme, Hände als Fächer, verzweigte Flügel, in wechselnden Bildformaten auf Schwarz. | 2 | gross | hook, portrait, uebergang, trailer |
 
-## kinetik-typo (3)
-
-| Karte | kurz | Energie | Aufwand | Einsatz |
-|---|---|---:|---|---|
-| [Nummern-Lyrik](karten/nummern-lyrik.md) | Liedzeilen als riesige 3D- und Grotesk-Typo über Fotos, nummerierte Kapitel auf satten Farbfeldern, Schallplatten, Chatblasen und Kalender-Widgets, alles in schnellen Schwenks und Drehungen auf einem sehr lauten Rap-Beat. | 5 | mittel | musikvideo, trailer, hook |
-| [Essay-Wortbild](karten/essay-wortbild.md) | Ein gesprochener Kurz-Essay, bei dem jedes Schlüsselwort als Typo ins Kinobild gesetzt wird, schmale rote Versalien hinter der Person, feine weiße Wörter frei im Raum, Schrift im Kreis und Handschrift, die sich zeichnet. | 3 | mittel | ganzes-kurzvideo, intro, trailer, portrait |
-| [Umkehrwort-Monolog](karten/umkehrwort-monolog.md) | Eine schnelle Stimme spricht einen Gedanken, und genau das gesprochene Wort steht riesig in Versalien in der Bildmitte, eins nach dem anderen hart getauscht, in der Umkehrfarbe des Bildes darunter, über einer sehr bunten, flachen Trickwelt, die alle drei Sekunden auf einem Wortanfang wechselt. | 3 | mittel | ganzes-kurzvideo, hook, intro |
-
 ## kopierer (3)
 
 | Karte | kurz | Energie | Aufwand | Einsatz |
@@ -390,6 +394,14 @@ Filtern: `python -I werkzeuge/bibliothek_index.py --filter braucht=nur-typo moto
 | [Kopierer-Blendlicht](karten/kopierer-blendlicht.md) | Körnige Schwarzweiß-Kopien voller ausbrennender Lichter, Blitzlicht-Ketten und Spiegelungen; ein kräftiges Blau taucht erst zur Mitte auf und füllt dann Objekte wie mit dem Marker. | 5 | mittel | trailer, hook, intro, produkt |
 | [Kopierer-Pegel](karten/kopierer-pegel.md) | Körnige Schwarzweiß-Kopien mit Messgeräte-Einblendungen und einem knalligen Magenta, eine Zahl im Stempel steigt Bild für Bild, bis die Farbe einmal das ganze Bild flutet. | 5 | mittel | trailer, hook, intro, produkt, musikvideo |
 | [Kopierer-Stakkato](karten/kopierer-stakkato.md) | Fotokopie in Zweiton mit genau einem Signalrot, Bilder springen im Sechzehntel auf einem langsamen, schweren Beat. | 5 | mittel | trailer, hook, intro |
+
+## oberflaeche (3)
+
+| Karte | kurz | Energie | Aufwand | Einsatz |
+|---|---|---:|---|---|
+| [Vektorweiß Zweitausend](karten/vektorweiss-zweitausend.md) | Weißes Nichts mit schwarzer Vektorgrafik der Nullerjahre und genau einem glänzenden Grün, eine Figur posiert, das Bild ruckelt mit zwölf Bildern je Sekunde, ein Ladekreis trennt die Runden. | 3 | klein | hook, intro, uebergang, musikvideo |
+| [Studio 3D](karten/studio-3d.md) | Ein Telefon steht in einem warmen Studio auf spiegelndem Boden, die Kamera fährt heran, jede Zeile auf dem Bildschirm bleibt scharf; große dunkle Schrift steht hinter dem Gerät im Raum. | 2 | mittel | ganzes-kurzvideo, produkt, intro |
+| [Webshop und Blitzlicht](karten/webshop-blitzlicht.md) | Eine pastellige Mode-Webseite klickt sich in weichen Übergängen auf, dann kippt das Stück in überstrahlte Blitzfotos mit kleiner Rosé-Typo. | 2 | mittel | intro, hook, produkt, ganzes-kurzvideo |
 
 ## werbespot (3)
 
@@ -405,13 +417,6 @@ Filtern: `python -I werkzeuge/bibliothek_index.py --filter braucht=nur-typo moto
 |---|---|---:|---|---|
 | [Klon-Spur](karten/klon-spur.md) | Eine Figur bewegt sich durch ein endloses weißes Studio und lässt bei jeder Bewegung eingefrorene Kopien zurück, bis eine ganze Spur aus Klonen das Bild füllt; dazwischen Nahaufnahmen und ein rauer roter Slogan. | 4 | mittel | hook, portrait, produkt, ganzes-kurzvideo, musikvideo |
 | [Springender Bildausschnitt](karten/springender-bildausschnitt.md) | Ein einziges Handyvideo läuft in einem Bildfenster auf Schwarz; das Fenster selbst tanzt im Takt, wird breit, schmal, kippt in die Tiefe und schließt sich zum Schlitz, um am neuen Ort wieder aufzugehen. | 2 | klein | musikvideo, portrait, uebergang, ganzes-kurzvideo |
-
-## oberflaeche (2)
-
-| Karte | kurz | Energie | Aufwand | Einsatz |
-|---|---|---:|---|---|
-| [Vektorweiß Zweitausend](karten/vektorweiss-zweitausend.md) | Weißes Nichts mit schwarzer Vektorgrafik der Nullerjahre und genau einem glänzenden Grün, eine Figur posiert, das Bild ruckelt mit zwölf Bildern je Sekunde, ein Ladekreis trennt die Runden. | 3 | klein | hook, intro, uebergang, musikvideo |
-| [Webshop und Blitzlicht](karten/webshop-blitzlicht.md) | Eine pastellige Mode-Webseite klickt sich in weichen Übergängen auf, dann kippt das Stück in überstrahlte Blitzfotos mit kleiner Rosé-Typo. | 2 | mittel | intro, hook, produkt, ganzes-kurzvideo |
 
 ## vorspann (1)
 

@@ -19,6 +19,10 @@ und `LIZENZ_WERKZEUGKASTEN.md` (Werkzeugkasten). Kein Teil des Pakets stammt aus
 | `.claude/skills/bang-motion/SKILL.md`, `starter/werkzeuge/bang/bang.mjs` (Ablauf und Regeln des Motors Bang Motion) | MIT | Copyright (c) 2026 Bang Tutorial | `.claude/skills/bang-motion/LICENSE`, `starter/werkzeuge/bang/LICENSE` |
 | `starter/werkzeuge/vox/vox.py` (Ablauf und Stilregeln des Vox-Erklärers) | MIT | Copyright (c) 2026 Kingsley | `starter/werkzeuge/vox/LICENSE` |
 | Handschrift Caveat (Glyphen-Umrisse in `starter/src/beispiele/whiteboard/handschrift.json`) | SIL OFL 1.1 | Copyright 2014 The Caveat Project Authors | `starter/src/beispiele/whiteboard/OFL.txt` |
+| Schrift Cormorant Garamond (`starter/stuecke/satz-mit-gewicht/schrift/`) | SIL OFL 1.1 | je Schrift in der Datei | `OFL.txt` im selben Ordner |
+| Schrift Outfit (`starter/stuecke/zeig-die-sache/schrift/`, `starter/stuecke/studio-3d/schrift/`) | SIL OFL 1.1 | je Schrift in der Datei | `OFL.txt` im selben Ordner |
+| Schriften Instrument Sans und Literata (`starter/stuecke/formel-und-ablauf/schrift/`) | SIL OFL 1.1 | je Schrift in der Datei | `InstrumentSans-OFL.txt` und `Literata-OFL.txt` im selben Ordner |
+| Idee und Startwerte der gerichteten Unschärfe in `starter/stuecke/satz-mit-gewicht/` | MIT | Copyright (c) 2026 Bang Tutorial | `starter/werkzeuge/bang/LICENSE` |
 | Schriften des 3D-Kino-Motors (Montserrat, Playfair Display, Anton) | SIL OFL 1.1 | je Schrift in der Datei | `starter/werkzeuge/animskills/motoren/kino3d_dateien/werkstatt/public/fonts/OFL.txt` |
 
 Wer einen dieser Bestandteile weitergibt, gibt den Volltext mit. Die Beschränkungen der Nutzungsbedingungen gelten für diese Teile
@@ -42,6 +46,8 @@ der ausgeschlossenen Figuren zeigen.
 | `handzeichnung` | github.com/ToBeWin/HandDraw-Skill | MIT | Die Komposition `WhiteboardHand` im Starter ist eine eigene Umsetzung; Handschrift und Hände siehe Abschnitt 1. |
 | `bilddienst` | github.com/LunaAI519/motion-skill | MIT | Nur das Rezept (Prompts). Bild- und Videodienste nach deren eigenen Bedingungen und Kosten; kein Dienst wird ohne Ja des Menschen gerufen. |
 | `bang` | github.com/bangtutorial/bang-motion | MIT | GSAP 3.15 unter der Standard „No Charge“ License von Webflow (frei auch kommerziell, keine Namensnennung; nicht erlaubt sind Werkzeuge zum Bauen von Animationen ohne Code, die mit Webflow konkurrieren; GSAP ist nicht Teil des Pakets), three.js MIT, puppeteer-core Apache 2.0, Schriften über @fontsource unter SIL OFL 1.1. Der After-Effects-Weg des Projekts nutzt einen fremden Dienst und gehört nicht zum Paket. |
+| Stück `papierbuehne` | github.com/cth9191/animate | MIT | Holt `starter/stuecke/papierbuehne/rechne.py einrichten`, dazu playwright-core (Apache 2.0). Der Lizenztext liegt als `LIZENZ_animate_MIT.txt` beim Stück und bleibt dabei. |
+| Stück `studio-3d` | npm (three 0.187.0, playwright-core 1.65.1) | MIT und Apache 2.0 | Die Bibliotheken bringen ihre Lizenz in `node_modules` mit. |
 | `kino3d` | eigener Code des Pakets | Nutzungsbedingungen des Werkzeugkastens | Bibliotheken, die `npm install` holt: three.js MIT, React Three Fiber MIT, postprocessing Zlib, Remotion wie in Abschnitt 3. |
 
 Die Kennungen im Feld `animskill.stil` der Karten sind die Namen der Stil-Rezepte im jeweiligen Motor; über sie findet der Motor
@@ -50,6 +56,9 @@ werden.
 
 ## 3. Was `npm install` holt
 
-Remotion und seine Pakete stehen unter der Lizenz von Remotion; für Unternehmen ab einer bestimmten Größe ist dort eine Firmenlizenz
-nötig (remotion.dev/license). Diese Pflicht liegt beim Käufer. Schriften lädt der Starter über Google Fonts (SIL Open Font License).
+Remotion und seine Pakete stehen unter der Lizenz von Remotion. Kostenlos, auch gewerblich, ist Remotion für Einzelpersonen, für
+Firmen mit bis zu drei Mitarbeitern und für gemeinnützige Organisationen. Ab vier Personen ist eine Firmenlizenz nötig: 25 US-Dollar
+je Platz und Monat für alle, die Videos von Hand bauen (auch mit KI-Helfern). Wer Videos automatisch rendern lässt, zahlt 0,01 US-Dollar
+je Render, mindestens 100 US-Dollar im Monat. Stand 23.12.2026, abgerufen unter remotion.dev/docs/license/pricing; es gilt, was dort
+heute steht. Diese Pflicht liegt beim Käufer. Schriften lädt der Starter über Google Fonts (SIL Open Font License).
 Die übrigen Bibliotheken bringen ihre Lizenz in `starter/node_modules/<paket>/` mit.
